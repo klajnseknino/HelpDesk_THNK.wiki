@@ -1,4 +1,4 @@
-kateri kontrolni cilji procesov AI7 so podprti s storitvijo GitHub in v kolikšni meri so podprti?
+### Kateri kontrolni cilji procesov AI7 so podprti s storitvijo GitHub in v kolikšni meri so podprti?
 
 **AI7.2 Test Plan**
 Orodje GitHub omogoča tvorbo dokumenta, ki predstavlja neko vodilo za strukturirano testiranje oz. upravljanje rešitve.
@@ -31,7 +31,12 @@ Tega orodje ne podpira.
 Orodje omogoča vpogled v celotno zgodovino razvoja tudi po zaključku projekta.
 na kateri stopnji zrelostnega modela po procesu AI6 oz. AI7 je podjetje, če uporablja storitev GitHub?
 
-katere metrike procesa AI7 so na storitvi GitHub podprte samodejno?
-na kateri stopnji zrelostnega modela po procesu AI7 je podjetje, če uporablja storitev GitHub?
 
-kateri kontrolni cilji procesov AI7 so podprti s storitvijo GitHub in v kolikšni meri so podprti?
+
+### Katere metrike procesa AI7 so na storitvi GitHub podprte samodejno?
+1. Number of changes without required management sign-off before implementation
+2. Number of errors found during internal or external audits regarding the installation and accreditation process
+
+
+### Na kateri stopnji zrelostnega modela po procesu AI7 je podjetje, če uporablja storitev GitHub?
+Stopnja: 4 Managed and Measurable (upravljalna in merljiva)
