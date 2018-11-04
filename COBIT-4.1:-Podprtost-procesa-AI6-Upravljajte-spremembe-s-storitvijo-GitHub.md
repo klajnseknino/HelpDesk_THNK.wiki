@@ -15,6 +15,7 @@ AI6.5 Zaključek spremembe in dokumentacija: Orodje GitHun omogoča vpeljavo pos
 1. Število sprememb.
 2. Število projektov ali verzij projekta.
 3. Število težav uvrščenih v posamezno fazo.
+4. Število aktivnih težav.
 
 **Na kateri stopnji zrelostnega modela po procesu AI6 je podjetje, če uporablja storitev GitHub?**
 
