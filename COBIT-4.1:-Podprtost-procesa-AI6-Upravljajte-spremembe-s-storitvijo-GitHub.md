@@ -1,4 +1,4 @@
-kateri kontrolni cilji procesov AI6 so podprti s storitvijo GitHub in v kolikšni meri so podprti?
+**kateri kontrolni cilji procesov AI6 so podprti s storitvijo GitHub in v kolikšni meri so podprti?**
 
 AI6.1 Sprememba standardov in postopkov: GitHub ponuja ustvarjanje zapisa, ki vsebuje opis težav, pripadajoče vloge, klasifikacijo težave, beleženje sprememb. Ponuja pregled na različicami sprememb. Dodajanje odgovornosti. Podprta je časovna sledljivost. 
 
@@ -8,9 +8,9 @@ AI6.3 Spremembe v izrednih razmerah: S pomočjo težav je možno voditi tudi izr
 
 AI6.4 Spremljanje statusa sprememb in poročanje: Orodje GitHub omogoča uvrščanje težav v posamezne faze, preko katerih lahko spremljamo spremembe in o njih tudi poročamo.
 
-AI6.5 Zaključek spremembe in dokumentacija: Orodje GitHun omogoča vpeljavo posodabljanja dokumentacije na projektu
+AI6.5 Zaključek spremembe in dokumentacija: Orodje GitHun omogoča vpeljavo posodabljanja dokumentacije na projektu, urejamo lahko vsak zapis.
 
-katere metrike procesa AI6 so na storitvi GitHub podprte samodejno?
+**katere metrike procesa AI6 so na storitvi GitHub podprte samodejno?**
 
 
 
