@@ -34,9 +34,10 @@ na kateri stopnji zrelostnega modela po procesu AI6 oz. AI7 je podjetje, če upo
 
 
 ### Katere metrike procesa AI7 so na storitvi GitHub podprte samodejno?
-1. Number of changes without required management sign-off before implementation
+1. Number of changes without required management sign-off before implementation. (Spremembe katerih ni bilo potrebno potrditi s strani upravljalcev)
 2. Number of errors found during internal or external audits regarding the installation and accreditation process
+(Število napak najdenih med razvojem.)
 
 
 ### Na kateri stopnji zrelostnega modela po procesu AI7 je podjetje, če uporablja storitev GitHub?
-Stopnja: 4 Managed and Measurable (upravljalna in merljiva)
+Stopnja: 4 Managed and Measurable (Vodeno in merljivo)
